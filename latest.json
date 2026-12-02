@@ -1,13 +1,13 @@
 {
-  "version": "0.6.99",
-  "notes": "Egg v0.6.99",
-  "pub_date": "2026-11-25T03:38:49Z",
+  "version": "0.7.0",
+  "notes": "Egg v0.7.0",
+  "pub_date": "2026-12-02T04:18:59Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTZaWTVXcGhtaU9YWkM4ajBWZmtnRllvWGNidGp0Z1VEbytKOC8yZ0dScEFrc0VRckFOMkFOc3VrR2JoNnMzdGpFQmEra0ZlaVhWdnZkSlVwQTNPdlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTc3ODQxCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6Ci9nV3dmQXZmck1FbXZ2SUhrSEtUV0piUTJQbWp3b1VpMTg0N0t2SmdVbUtqbjAxNWxhWm1zVXpiTzROYkpHUkRxeC9HKzF6RjYySEdxcVlVZFZLTkJRPT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.6.99/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTdaWkFFM2U4NVlKSVozaTNxNWdhVmJmMjFyckwrOTRFb3UwOFhSYWt1MSswTVYrZlBWWCtNY2lpdThrUmhjZHJiOC9KWmY2R0xLRDEybnhlZFB5OXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg1MDIyCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CjE4c21mWWp3bGluWEFQam9TZjlkWHYrSXdISStweEV3RVBnUWpKVGJXQVhzcnN3NzZQczFibEZjSm16VlBjSElRNXhRR1VxR2xtellSMktYRE9SUUJBPT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.7.0/Egg.Run.app.tar.gz"
     }
   }
 }
