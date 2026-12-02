@@ -1,13 +1,15 @@
 {
   "version": 1,
   "desk": [
-    { "ref": "egg/sandbox",             "min_app": "0.6.10" },
-    { "ref": "egg/ubuntu-26-desktop",   "min_app": "0.6.0" },
-    { "ref": "egg/ubuntu-26",           "min_app": "0.6.0" },
-    { "ref": "egg/alpine",              "min_app": "0.6.0" },
-    { "ref": "egg/arch",                "min_app": "0.6.37" },
-    { "ref": "egg/omarchy",             "min_app": "0.6.37" },
-    { "ref": "egg/debian-13",           "min_app": "0.6.37" },
-    { "ref": "egg/openclaw",            "min_app": "0.6.37" }
+    { "ref": "egg/sandbox",             "min_app": "0.7.0" },
+    { "ref": "egg/sundai-linux",        "min_app": "0.7.0" },
+    { "ref": "egg/ubuntu-26-desktop",   "min_app": "0.7.0" },
+    { "ref": "egg/ubuntu-26",           "min_app": "0.7.0" },
+    { "ref": "egg/alpine",              "min_app": "0.7.0" },
+    { "ref": "egg/arch",                "min_app": "0.7.0" },
+    { "ref": "egg/omarchy",             "min_app": "0.7.0" },
+    { "ref": "egg/debian-13",           "min_app": "0.7.0" },
+    { "ref": "egg/openclaw",            "min_app": "0.7.0" },
+    { "ref": "egg/zeroclaw",            "min_app": "0.7.0" }
   ]
 }
