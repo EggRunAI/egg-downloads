@@ -9,7 +9,10 @@
     { "ref": "egg/arch",                "min_app": "0.7.0" },
     { "ref": "egg/omarchy",             "min_app": "0.7.0" },
     { "ref": "egg/debian-13",           "min_app": "0.7.0" },
+    { "ref": "egg/kali",                "min_app": "0.7.0" },
     { "ref": "egg/openclaw",            "min_app": "0.7.0" },
-    { "ref": "egg/zeroclaw",            "min_app": "0.7.0" }
+    { "ref": "egg/zeroclaw",            "min_app": "0.7.0" },
+    { "ref": "egg/pure-darwin-desktop", "min_app": "0.7.4" },
+    { "ref": "egg/silo",                "min_app": "0.7.5" }
   ]
 }
