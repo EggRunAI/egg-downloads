@@ -13,6 +13,7 @@
     { "ref": "egg/openclaw",            "min_app": "0.7.0" },
     { "ref": "egg/zeroclaw",            "min_app": "0.7.0" },
     { "ref": "egg/pure-darwin-desktop", "min_app": "0.7.4" },
-    { "ref": "egg/silo",                "min_app": "0.7.5" }
+    { "ref": "egg/silo",                "min_app": "0.7.5" },
+    { "ref": "egg/ubuntu-touch-phone",  "min_app": "0.7.6" }
   ]
 }
