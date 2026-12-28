@@ -5,6 +5,28 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.0] — 2026-12-28
+
+### Windows eggs on a Mac
+- **Setup Windows**, a new app on the desk, installs Windows 11 from your own ISO with nothing to click.
+- A new graphics driver for Direct3D 11 and Direct3D 12. 3D games in the browser run faster, and the screen runs at
+  your display's own refresh rate.
+- WebGPU works in Microsoft Edge.
+- The driver disc is built into Egg Run: `egg run <egg> --guest-tools`.
+- Sound breaks up less, above all when it starts.
+- A Windows egg made before 0.8.0 needs the new driver to draw in 3D: start it once with `--guest-tools`, run
+  `install.cmd` from the EGGTOOLS disc as an administrator, and restart Windows. Or make a new egg.
+
+### Linux eggs on a Mac
+- A WebGPU page no longer takes Firefox down, and the desktop is drawn with less work for the processor.
+- Sound from a browser no longer stutters.
+
+### All eggs
+- The desk shows every egg, however many there are.
+- Security: a program connected over MCP can no longer change which of the Mac's folders an egg shares.
+- Newer graphics, TPM and model libraries.
+- A saved state made on 0.8.0 starts from its disk on an older Egg Run.
+
 ## [0.6.49] — 2026-10-28
 
 - A new egg window opens beside the Workspace window when the screen has room, otherwise cascaded off it, so neither window can hide the other completely when it comes to the front.
