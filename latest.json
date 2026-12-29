@@ -1,13 +1,13 @@
 {
-  "version": "0.8.0",
-  "notes": "### Windows eggs on a Mac\n- **Setup Windows**, a new app on the desk, installs Windows 11 from your own ISO with nothing to click.\n- A new graphics driver for Direct3D 11 and Direct3D 12. 3D games in the browser run faster, and the screen runs at\n  your display's own refresh rate.\n- WebGPU works in Microsoft Edge.\n- The driver disc is built into Egg Run: `egg run <egg> --guest-tools`.\n- Sound breaks up less, above all when it starts.\n- A Windows egg made before 0.8.0 needs the new driver to draw in 3D: start it once with `--guest-tools`, run\n  `install.cmd` from the EGGTOOLS disc as an administrator, and restart Windows. Or make a new egg.\n### Linux eggs on a Mac\n- A WebGPU page no longer takes Firefox down, and the desktop is drawn with less work for the processor.\n- Sound from a browser no longer stutters.\n### All eggs\n- The desk shows every egg, however many there are.\n- Security: a program connected over MCP can no longer change which of the Mac's folders an egg shares.\n- Newer graphics, TPM and model libraries.\n- A saved state made on 0.8.0 starts from its disk on an older Egg Run.",
-  "pub_date": "2026-12-29T00:15:47Z",
+  "version": "0.8.1",
+  "notes": "### Windows eggs on a Mac\n- Windows no longer runs out of memory on pages that draw many pictures. In 0.8.0 a WebGPU page could fill an egg's\n  memory in seconds, and an evening of browser games could slow it down.\n- An egg made with 0.8.0 needs the new driver for that: start it once with `--guest-tools`, run `install.cmd` from the\n  EGGTOOLS disc as an administrator, and restart Windows.\n- WebGPU pages that make a new picture for every frame are no longer dark.\n- Setup Windows no longer waits for ever when Windows cannot fetch its first updates, takes an ISO that is open in\n  Finder, and shows the graphics driver as a step of its own.\n- The Dock shows the Windows logo for a Windows egg, and the system's logo for any egg without one of its own.\n- `egg build` uses the recipe's logo for an egg installed from its own disc, and attaches the driver disc to a Windows\n  install.\n### Programs connected over MCP\n- `windows_setup` installs Windows from your ISO, and `windows_setup_status` says how far it is.\n### All eggs\n- A program that watches a terminal no longer loses it now and then.",
+  "pub_date": "2026-12-29T04:21:56Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbStSZTdrYXFxWEh5aDFNclU3VmNFZ2MycTdkeXhwTkt4cm00NUZ5RTF1em9oWW9FWWVacWhTWnY1R3loZUxLY05HSFhyL1ZqR2VhbEx6L2s1Yy92blFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTAzMjU3CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CmNPZEhNM3l3d2xUM3hNUzFvb09sK3kva1NHd01OMFN4RWs2WlBmZStSQ3hBZmdFczNEZ1Z0NThLT0pZY3k5T0xSNTNPQ0JDMVQ0cm1mc1BtZ01EVUJRPT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.0/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTlVeGZodHRmVUEycE81cm1yVTZGZEkwTlVnWEhpSkRyb29udDZnaGg3VmoyT2t5bmliU20rRXdHNVRRcEZBT0hmZnhXUlIyTUYrSUFTcnprK2JQQ2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE4MDMwCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CmVHMUh2YjlPdXJVK1NhamlvM1hZaDdKYmE4VFpvdHl1U2oxclplWmVpYkw5QUJqVVdPMm94Zk1MR2F5ME93bUdqRi9mdk5tS0VMMHp0b2hCc1plQ0N3PT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.1/Egg.Run.app.tar.gz"
     }
   }
 }
