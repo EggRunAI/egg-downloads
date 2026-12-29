@@ -5,6 +5,26 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.1] — 2026-12-28
+
+### Windows eggs on a Mac
+- Windows no longer runs out of memory on pages that draw many pictures. In 0.8.0 a WebGPU page could fill an egg's
+  memory in seconds, and an evening of browser games could slow it down.
+- An egg made with 0.8.0 needs the new driver for that: start it once with `--guest-tools`, run `install.cmd` from the
+  EGGTOOLS disc as an administrator, and restart Windows.
+- WebGPU pages that make a new picture for every frame are no longer dark.
+- Setup Windows no longer waits for ever when Windows cannot fetch its first updates, takes an ISO that is open in
+  Finder, and shows the graphics driver as a step of its own.
+- The Dock shows the Windows logo for a Windows egg, and the system's logo for any egg without one of its own.
+- `egg build` uses the recipe's logo for an egg installed from its own disc, and attaches the driver disc to a Windows
+  install.
+
+### Programs connected over MCP
+- `windows_setup` installs Windows from your ISO, and `windows_setup_status` says how far it is.
+
+### All eggs
+- A program that watches a terminal no longer loses it now and then.
+
 ## [0.8.0] — 2026-12-28
 
 ### Windows eggs on a Mac
