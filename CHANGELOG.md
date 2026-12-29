@@ -5,6 +5,27 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.2] — 2026-12-29
+
+### Windows eggs on a Mac
+- Security: a fault in how the Mac checks graphics commands from a Windows egg is fixed. Update if you run Windows eggs.
+- Programs connected over MCP can run commands and read and write files in a Windows egg, as they can in a Linux egg.
+  Setup Windows installs what this needs. In a Windows egg you already have, start it once with `--guest-tools` and run
+  `install.cmd` from the EGGTOOLS disc as an administrator.
+- WebGL 2 pages that use transform feedback, as some particle effects do, are drawn.
+- A Direct3D 12 program that waits more than five seconds for other graphics work keeps its graphics device.
+- A page that keeps making new shaders hardly adds to the Mac's memory any more.
+- A live snapshot of a busy Windows egg without 3D goes on after it is restored. Restore it with 0.8.2 or later: an older
+  Egg Run can freeze it.
+
+### Programs connected over MCP
+- `windows_setup` answers within seconds while macOS asks whether the Downloads folder may be read.
+
+### All eggs
+- The desk shows a copy of any egg, and copies and renamed eggs carry their own name.
+- Short writes from an egg to a USB device arrive as they were sent.
+- Egg Run writes much less to its logs.
+
 ## [0.8.1] — 2026-12-28
 
 ### Windows eggs on a Mac
