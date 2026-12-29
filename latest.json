@@ -1,13 +1,13 @@
 {
-  "version": "0.8.1",
-  "notes": "### Windows eggs on a Mac\n- Windows no longer runs out of memory on pages that draw many pictures. In 0.8.0 a WebGPU page could fill an egg's\n  memory in seconds, and an evening of browser games could slow it down.\n- An egg made with 0.8.0 needs the new driver for that: start it once with `--guest-tools`, run `install.cmd` from the\n  EGGTOOLS disc as an administrator, and restart Windows.\n- WebGPU pages that make a new picture for every frame are no longer dark.\n- Setup Windows no longer waits for ever when Windows cannot fetch its first updates, takes an ISO that is open in\n  Finder, and shows the graphics driver as a step of its own.\n- The Dock shows the Windows logo for a Windows egg, and the system's logo for any egg without one of its own.\n- `egg build` uses the recipe's logo for an egg installed from its own disc, and attaches the driver disc to a Windows\n  install.\n### Programs connected over MCP\n- `windows_setup` installs Windows from your ISO, and `windows_setup_status` says how far it is.\n### All eggs\n- A program that watches a terminal no longer loses it now and then.",
-  "pub_date": "2026-12-29T04:21:56Z",
+  "version": "0.8.2",
+  "notes": "### Windows eggs on a Mac\n- Security: a fault in how the Mac checks graphics commands from a Windows egg is fixed. Update if you run Windows eggs.\n- Programs connected over MCP can run commands and read and write files in a Windows egg, as they can in a Linux egg.\n  Setup Windows installs what this needs. In a Windows egg you already have, start it once with `--guest-tools` and run\n  `install.cmd` from the EGGTOOLS disc as an administrator.\n- WebGL 2 pages that use transform feedback, as some particle effects do, are drawn.\n- A Direct3D 12 program that waits more than five seconds for other graphics work keeps its graphics device.\n- A page that keeps making new shaders hardly adds to the Mac's memory any more.\n- A live snapshot of a busy Windows egg without 3D goes on after it is restored. Restore it with 0.8.2 or later: an older\n  Egg Run can freeze it.\n### Programs connected over MCP\n- `windows_setup` answers within seconds while macOS asks whether the Downloads folder may be read.\n### All eggs\n- The desk shows a copy of any egg, and copies and renamed eggs carry their own name.\n- Short writes from an egg to a USB device arrive as they were sent.\n- Egg Run writes much less to its logs.",
+  "pub_date": "2026-12-29T16:25:12Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTlVeGZodHRmVUEycE81cm1yVTZGZEkwTlVnWEhpSkRyb29udDZnaGg3VmoyT2t5bmliU20rRXdHNVRRcEZBT0hmZnhXUlIyTUYrSUFTcnprK2JQQ2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTE4MDMwCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CmVHMUh2YjlPdXJVK1NhamlvM1hZaDdKYmE4VFpvdHl1U2oxclplWmVpYkw5QUJqVVdPMm94Zk1MR2F5ME93bUdqRi9mdk5tS0VMMHp0b2hCc1plQ0N3PT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.1/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbThpWCtVbDY1YnFKNld5aUEzMVF0SXYrRWE5RXBkYnNtTzRNa05zNVBFckNhYTVYSHlYengvbitFS3pqYzhWTjducTVYbmJzWndUU0R6UTVLbTd4NVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYxNDI2CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CkVjSWpmM1dMVVA5RU1yQ3k2ZFZnWFoxcHlOL3ZscGw4cUNzVFNycU5aT1dmbHd1S3VqOTEvTVhhYm02YWc2ZHU5MGZzZnF5K0kyT1VYV29ERndUdUJ3PT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.2/Egg.Run.app.tar.gz"
     }
   }
 }
