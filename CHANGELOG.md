@@ -5,6 +5,13 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.3] — 2026-12-29
+
+### Windows eggs on a Mac
+- WebGPU pages in Microsoft Edge draw faster: a 3D game in 4K went from 60 to 92 frames a second on an M5 Max. A Windows
+  egg you make with this version has it. In one you already have, start it once with `--guest-tools`, run `install.cmd`
+  from the EGGTOOLS disc as an administrator, and restart Windows.
+
 ## [0.8.2] — 2026-12-29
 
 ### Windows eggs on a Mac
