@@ -1,13 +1,13 @@
 {
-  "version": "0.8.3",
-  "notes": "### Windows eggs on a Mac\n- WebGPU pages in Microsoft Edge draw faster: a 3D game in 4K went from 60 to 92 frames a second on an M5 Max. A Windows\n  egg you make with this version has it. In one you already have, start it once with `--guest-tools`, run `install.cmd`\n  from the EGGTOOLS disc as an administrator, and restart Windows.",
-  "pub_date": "2026-12-29T23:37:16Z",
+  "version": "0.8.4",
+  "notes": "### Linux eggs on a Mac\n- The keyboard works in the boot menu: the arrow keys, Enter, and `e` to change a line. Before, the menu could not be used\n  from the egg's window.\n- The boot menu fits the egg's screen. On a screen smaller than 1920x1080 part of it was out of sight.\n### All eggs\n- A larger disk size in the Edit window makes the egg's disk larger at its next start from the disk. A Linux egg with our\n  guest agent enlarges its system partition by itself; in a Windows egg, extend C: in Windows. An egg whose `egg.toml`\n  already asks for more disk than it has grows to that size.\n### Building eggs\n- A Fedora build that names no disk size gets 16 GB, which its desktop needs. A disk that is too small ends the build with\n  the installer's own message.",
+  "pub_date": "2026-12-30T04:50:10Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTNuYllseHJ1anNic0gyMDBEM3VpY2p1Z3dIMHNib3pyMzVhUUltMmRiL3dPTWIzenU1TEVhOXlvYjlxUnhsT2RrdDZjSkx6b2RiQlhteWZNb3hGdUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg3MzQxCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CjljRmhLazlGM1g3bytMaUV4TDlYdTBra1JOdVFtVHo5L2w0ZGhVK2dZZGhUUCsvaStkM3FrMFpLWmJGWXZDZmJOeHBJcENNYktmTnJjeVBQWVlya0J3PT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.3/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbSsyZjJ1QlNobWJuT1JlNlBUYldGOVNpQkVTV3NGQzdsZTc0eWZnQm9BZGlUOFIvMHU4MW5Oa3VmSll6U0RDQmxCZ2k4L2dnREdHdTZIeFBwOGIvNmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2MTE2CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6Ck1kYnYzNU94NmZvM0tGM1FvaTdoYkdVbWRHWURZNm93WkVvdGJFNi93QjJhNWRtUUkwcm8walNiczc5RmpDQVlpUEhrOHdSc1JsSXI4U3E3UHRaU0JRPT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.4/Egg.Run.app.tar.gz"
     }
   }
 }
