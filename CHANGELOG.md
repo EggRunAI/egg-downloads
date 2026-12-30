@@ -5,6 +5,22 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.4] — 2026-12-29
+
+### Linux eggs on a Mac
+- The keyboard works in the boot menu: the arrow keys, Enter, and `e` to change a line. Before, the menu could not be used
+  from the egg's window.
+- The boot menu fits the egg's screen. On a screen smaller than 1920x1080 part of it was out of sight.
+
+### All eggs
+- A larger disk size in the Edit window makes the egg's disk larger at its next start from the disk. A Linux egg with our
+  guest agent enlarges its system partition by itself; in a Windows egg, extend C: in Windows. An egg whose `egg.toml`
+  already asks for more disk than it has grows to that size.
+
+### Building eggs
+- A Fedora build that names no disk size gets 16 GB, which its desktop needs. A disk that is too small ends the build with
+  the installer's own message.
+
 ## [0.8.3] — 2026-12-29
 
 ### Windows eggs on a Mac
