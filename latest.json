@@ -1,13 +1,13 @@
 {
-  "version": "0.8.4",
-  "notes": "### Linux eggs on a Mac\n- The keyboard works in the boot menu: the arrow keys, Enter, and `e` to change a line. Before, the menu could not be used\n  from the egg's window.\n- The boot menu fits the egg's screen. On a screen smaller than 1920x1080 part of it was out of sight.\n### All eggs\n- A larger disk size in the Edit window makes the egg's disk larger at its next start from the disk. A Linux egg with our\n  guest agent enlarges its system partition by itself; in a Windows egg, extend C: in Windows. An egg whose `egg.toml`\n  already asks for more disk than it has grows to that size.\n### Building eggs\n- A Fedora build that names no disk size gets 16 GB, which its desktop needs. A disk that is too small ends the build with\n  the installer's own message.",
-  "pub_date": "2026-12-30T04:50:10Z",
+  "version": "0.8.5",
+  "notes": "### Restoring an egg\n- A restored egg has the ports its settings name today. A port you closed since the snapshot stays closed, and a port you\n  open in a restored egg is there at its next start. A copy of an egg uses its own ports.\n- A restored egg answers its first connection at once.\n- When another egg has the old address of the one you restore, the restored egg gets an address of its own by itself, most\n  systems within ten seconds. The other egg is not disturbed.\n### Named networks\n- An egg keeps its address on a named network, also after it was off for a month.\n- An egg's ports close when it leaves the network, and another egg can use them.\n### All eggs\n- Each log of an egg takes at most 100 MB. The oldest part is deleted when a new one begins.\n- A larger disk you asked for is kept when you rename or copy the egg before its next start.\n- `egg rename` asks you to stop a running egg first, as the app does.\n### Egg Carton, on x86 and ARM hosts\n- Windows 11 comes back from a snapshot without a crash on hosts with Linux 6.18 or later. It needs a snapshot taken with\n  this version.\n- A restored egg keeps its ports and its named network.",
+  "pub_date": "2026-12-30T18:41:17Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbSsyZjJ1QlNobWJuT1JlNlBUYldGOVNpQkVTV3NGQzdsZTc0eWZnQm9BZGlUOFIvMHU4MW5Oa3VmSll6U0RDQmxCZ2k4L2dnREdHdTZIeFBwOGIvNmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA2MTE2CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6Ck1kYnYzNU94NmZvM0tGM1FvaTdoYkdVbWRHWURZNm93WkVvdGJFNi93QjJhNWRtUUkwcm8walNiczc5RmpDQVlpUEhrOHdSc1JsSXI4U3E3UHRaU0JRPT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.4/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTRlYmpDY0Rmd3ZtOWhYMFQyUEdJTXBIUkhXaGF3czdGQjhkVHFtdVFkc3RoWkNXR2VJQ3hsaFNDU2tNdExLVm5qZUVpbnFuSmZJNXF2c1ZnREMxZFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU1OTc1CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6Cks2Nk1wTUtZM1E3L08vQXBHbEpvK29nalZoM0doTjRhVUkwMTlHZm1QUnE5NWU5VnFkeUdlMyt2cVo4SHVQaEFmN3RDa21BV3A4K0ZaOGFIN1ZvWkRnPT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.5/Egg.Run.app.tar.gz"
     }
   }
 }
