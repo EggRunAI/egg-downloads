@@ -5,6 +5,29 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.5] — 2026-12-30
+
+### Restoring an egg
+- A restored egg has the ports its settings name today. A port you closed since the snapshot stays closed, and a port you
+  open in a restored egg is there at its next start. A copy of an egg uses its own ports.
+- A restored egg answers its first connection at once.
+- When another egg has the old address of the one you restore, the restored egg gets an address of its own by itself, most
+  systems within ten seconds. The other egg is not disturbed.
+
+### Named networks
+- An egg keeps its address on a named network, also after it was off for a month.
+- An egg's ports close when it leaves the network, and another egg can use them.
+
+### All eggs
+- Each log of an egg takes at most 100 MB. The oldest part is deleted when a new one begins.
+- A larger disk you asked for is kept when you rename or copy the egg before its next start.
+- `egg rename` asks you to stop a running egg first, as the app does.
+
+### Egg Carton, on x86 and ARM hosts
+- Windows 11 comes back from a snapshot without a crash on hosts with Linux 6.18 or later. It needs a snapshot taken with
+  this version.
+- A restored egg keeps its ports and its named network.
+
 ## [0.8.4] — 2026-12-29
 
 ### Linux eggs on a Mac
