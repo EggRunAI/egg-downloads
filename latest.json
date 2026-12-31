@@ -1,13 +1,13 @@
 {
-  "version": "0.8.5",
-  "notes": "### Restoring an egg\n- A restored egg has the ports its settings name today. A port you closed since the snapshot stays closed, and a port you\n  open in a restored egg is there at its next start. A copy of an egg uses its own ports.\n- A restored egg answers its first connection at once.\n- When another egg has the old address of the one you restore, the restored egg gets an address of its own by itself, most\n  systems within ten seconds. The other egg is not disturbed.\n### Named networks\n- An egg keeps its address on a named network, also after it was off for a month.\n- An egg's ports close when it leaves the network, and another egg can use them.\n### All eggs\n- Each log of an egg takes at most 100 MB. The oldest part is deleted when a new one begins.\n- A larger disk you asked for is kept when you rename or copy the egg before its next start.\n- `egg rename` asks you to stop a running egg first, as the app does.\n### Egg Carton, on x86 and ARM hosts\n- Windows 11 comes back from a snapshot without a crash on hosts with Linux 6.18 or later. It needs a snapshot taken with\n  this version.\n- A restored egg keeps its ports and its named network.",
-  "pub_date": "2026-12-30T18:41:17Z",
+  "version": "0.8.6",
+  "notes": "### All eggs\n- Every egg has its picture, however many run on one machine. Before, sixteen could have one, and of several eggs started\n  at the same moment some had none or another egg's.\n### Egg Carton\n- **Security:** in versions 0.7.0 to 0.8.5, a person signed in to the console could reach functions of a host that their\n  role does not allow. Upgrade the hub, then the hosts.\n- The role Viewer only looks. An egg's window says \"View only\", and the mouse, the keyboard and the controls are for\n  operators and admins. So are the files inside an egg.\n- Whoever you remove is out: their open windows and terminals close within seconds, and the console asks what to do with\n  the API tokens they made.\n- A screenshot taken in the console leaves no file on the host.",
+  "pub_date": "2026-12-31T03:33:38Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTRlYmpDY0Rmd3ZtOWhYMFQyUEdJTXBIUkhXaGF3czdGQjhkVHFtdVFkc3RoWkNXR2VJQ3hsaFNDU2tNdExLVm5qZUVpbnFuSmZJNXF2c1ZnREMxZFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU1OTc1CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6Cks2Nk1wTUtZM1E3L08vQXBHbEpvK29nalZoM0doTjRhVUkwMTlHZm1QUnE5NWU5VnFkeUdlMyt2cVo4SHVQaEFmN3RDa21BV3A4K0ZaOGFIN1ZvWkRnPT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.5/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTQvcDQrRXBxMnhxd0RwNk9BeFVnZHdmc1RjOWRxM3FLQy8rVkYrSGNwSUJqYk5tdUtudE10SnRITG02WVUvL3RXVFRJMEJ2SlNhRkp4QTBPbnNVSVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3OTI5CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CnRtak5FcGUvcDFUU0Y0bXU2SXhiQVpCcHNvQ0dRSmZOU01JWFljbE52aDNZOXpkemVSQ3NmMmo1Q3Y0NHQxcXEzNG1oaVRsTnR2cm14MTNXTjdBVkR3PT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.6/Egg.Run.app.tar.gz"
     }
   }
 }
