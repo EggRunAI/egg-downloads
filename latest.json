@@ -1,13 +1,13 @@
 {
-  "version": "0.8.6",
-  "notes": "### All eggs\n- Every egg has its picture, however many run on one machine. Before, sixteen could have one, and of several eggs started\n  at the same moment some had none or another egg's.\n### Egg Carton\n- **Security:** in versions 0.7.0 to 0.8.5, a person signed in to the console could reach functions of a host that their\n  role does not allow. Upgrade the hub, then the hosts.\n- The role Viewer only looks. An egg's window says \"View only\", and the mouse, the keyboard and the controls are for\n  operators and admins. So are the files inside an egg.\n- Whoever you remove is out: their open windows and terminals close within seconds, and the console asks what to do with\n  the API tokens they made.\n- A screenshot taken in the console leaves no file on the host.",
-  "pub_date": "2026-12-31T03:33:38Z",
+  "version": "0.8.7",
+  "notes": "### Egg Carton\n- **Security:** in versions up to 0.8.6, a person with the role Operator could attach a disk of a host to an egg. Upgrade\n  the hub. It then refuses this for hosts of an older version too.\n- Your own watermark. In Settings, an admin of a licensed Carton chooses the mark in the picture of every egg, in its\n  recordings and its screenshots: Egg Run's, your own logo in its place, or none, in a corner or at an exact place.\n  Running eggs follow within seconds. New Egg and Edit can give one egg another place.\n- Edit works for an egg without a base image, such as an installed Windows.\n- Edit changes what you changed and keeps the rest: the ports you opened in an egg, a graphics card that is passed\n  through and what was written into its settings by hand. A joined host needs this version for it.\n- Starting an egg on a joined host no longer fails now and then with \"the connection to this host was closed\".",
+  "pub_date": "2026-12-31T15:22:33Z",
   "min_required": "0.6.91",
   "min_recommended": "0.6.91",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTQvcDQrRXBxMnhxd0RwNk9BeFVnZHdmc1RjOWRxM3FLQy8rVkYrSGNwSUJqYk5tdUtudE10SnRITG02WVUvL3RXVFRJMEJ2SlNhRkp4QTBPbnNVSVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3OTI5CWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CnRtak5FcGUvcDFUU0Y0bXU2SXhiQVpCcHNvQ0dRSmZOU01JWFljbE52aDNZOXpkemVSQ3NmMmo1Q3Y0NHQxcXEzNG1oaVRsTnR2cm14MTNXTjdBVkR3PT0K",
-      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.6/Egg.Run.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYm1NZUlVVVZTbTBnZkFUdjhMTTJNSmhrN2VXaU51WEs1aHZ5bFA5cENVWjF2NFVwT1VvYTlzMC9Hc1h5TnBXUm0yVlBJRzFFK2k2Um4xVWpWSm5VVTNRZG1XMHpnN1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMwMzYyCWZpbGU6RWdnIFJ1bi5hcHAudGFyLmd6CmtNTHdmNDJYWmE2dXNwQm53WC84SE9OMVkxNGxpZXkybTdVaWNzbTcrU1gzL1A3QTBPMHg0OTFON1Jtd2ZnY3hqbENrRFNlcld2b0pCVEU1MjYyL0JRPT0K",
+      "url": "https://github.com/EggRunAI/egg-downloads/releases/download/v0.8.7/Egg.Run.app.tar.gz"
     }
   }
 }
