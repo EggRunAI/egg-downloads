@@ -5,6 +5,21 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.6] — 2026-12-30
+
+### All eggs
+- Every egg has its picture, however many run on one machine. Before, sixteen could have one, and of several eggs started
+  at the same moment some had none or another egg's.
+
+### Egg Carton
+- **Security:** in versions 0.7.0 to 0.8.5, a person signed in to the console could reach functions of a host that their
+  role does not allow. Upgrade the hub, then the hosts.
+- The role Viewer only looks. An egg's window says "View only", and the mouse, the keyboard and the controls are for
+  operators and admins. So are the files inside an egg.
+- Whoever you remove is out: their open windows and terminals close within seconds, and the console asks what to do with
+  the API tokens they made.
+- A screenshot taken in the console leaves no file on the host.
+
 ## [0.8.5] — 2026-12-30
 
 ### Restoring an egg
