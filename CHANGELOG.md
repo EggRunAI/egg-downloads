@@ -5,6 +5,19 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.7] — 2026-12-31
+
+### Egg Carton
+- **Security:** in versions up to 0.8.6, a person with the role Operator could attach a disk of a host to an egg. Upgrade
+  the hub. It then refuses this for hosts of an older version too.
+- Your own watermark. In Settings, an admin of a licensed Carton chooses the mark in the picture of every egg, in its
+  recordings and its screenshots: Egg Run's, your own logo in its place, or none, in a corner or at an exact place.
+  Running eggs follow within seconds. New Egg and Edit can give one egg another place.
+- Edit works for an egg without a base image, such as an installed Windows.
+- Edit changes what you changed and keeps the rest: the ports you opened in an egg, a graphics card that is passed
+  through and what was written into its settings by hand. A joined host needs this version for it.
+- Starting an egg on a joined host no longer fails now and then with "the connection to this host was closed".
+
 ## [0.8.6] — 2026-12-30
 
 ### All eggs
