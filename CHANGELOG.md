@@ -5,6 +5,54 @@ Newest first. Dates are release dates.
 
 Every version is a [GitHub Release](https://github.com/EggRunAI/egg-downloads/releases); [`latest.json`](latest.json) is what the app's updater reads.
 
+## [0.8.8] — 2027-01-01
+
+### Power: the same four actions everywhere
+- Shut down, Restart, Suspend and Forced Power Off do the same thing in the app, in an egg's own window, on the viewer
+  page, in the Carton's console, on the command line (`egg shutdown`, `egg restart`, `egg suspend`) and through MCP
+  (`vm_restart`, `vm_suspend`), on the Mac, x86 and ARM.
+- Shut down presses the egg's power button and waits up to three minutes. It never cuts the power: an egg that ignores
+  it is left running, and you read "did not shut down — use Forced Power Off". Before, x86 and ARM cut the power after
+  two minutes.
+- Restart is a clean shut down and a start, never a reset.
+- A suspended egg resumes at its next Start, in a Carton and from the phone too. "Start fresh" boots its disk, and the
+  session stays in Snapshots. A session is never resumed over a disk that was used since.
+- A paused egg can be shut down, restarted, suspended and saved in a snapshot. Before, a Shut down of one waited three
+  minutes for nothing, and on the Mac the session of an egg suspended while paused could not be resumed.
+- Suspending and resuming no longer leaves one more "Suspended" snapshot behind each time.
+- On x86 a resumed egg hears its power button.
+- `egg restore` of an egg that is running is refused. Before, the running egg lost what it wrote afterwards.
+- On x86 an egg whose system restarts when the power button is pressed is started again, as on the Mac and ARM. A
+  Windows egg built before 2026-11-11 may be one.
+- `egg stop` is the power cut it always was, and its help says so.
+
+### All eggs
+- A Linux egg on the Mac and on ARM knows what machine it is: maker, model, serial number and UUID, as `hostnamectl`
+  and `dmidecode` show them. Each egg has its own; it is never the host's.
+- On the Mac an egg that was resumed and then restarted from inside keeps that identity, a Windows egg too.
+- Edit in the Mac app changes what you changed and keeps the rest, such as a port you opened from the egg's window.
+
+### The desk
+- Two looks for the desk's icons, Classic and Modern: the tray's Settings, Theme.
+- Egg Catalog, a new app: the systems you can put on your desk, on shelves, with search and a click to download.
+
+### Egg Carton
+- **Security:** in every version up to 0.8.7, an egg started by hand with `egg run` on an ARM host served its screen,
+  keyboard and mouse to the host's network on port 8088 with no token. It is served to the host alone now. Eggs that a
+  Carton starts were not affected. Upgrade ARM hosts.
+- The console has the Power menu in place of the Stop square, and a suspended egg shows Resume and Start fresh. In
+  0.8.7 Stop cut the power of an egg on the hub's own machine.
+- An egg that a Carton starts on an ARM host stays up. Before, it ended within seconds.
+- A start or a resume that fails on a joined host says why, for instance that the host has no memory left for it.
+  Before, the console said "egg starting" and nothing after.
+- New Egg on a joined host gets the resolution, the network and the stream you chose.
+- Restore in the console brings an egg of a joined host back with its picture.
+- The picture in the console adapts to a slow line.
+- New Egg and Edit show that a Carton always streams its eggs.
+- A hub that reaches a host from another address than the host expects is no longer cut off when it asks much at once.
+- On ARM an egg started from a snapshot keeps its guest agent and gets the right time.
+- Stop from the phone or the web, for an egg of your own machine, is a clean shut down. Before, it cut the power.
+
 ## [0.8.7] — 2026-12-31
 
 ### Egg Carton
